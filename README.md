@@ -235,7 +235,7 @@ Flop\ Ratio = \frac{1613}{14876} = 0.108429685
 Percentage\ of\ DFF's = 0.108429685 * 100 = 10.84296854\ \%
 ```
 
-## Section 2 - Good floorplan vs bad floorplan and introduction to library cells (16/03/2024 - 17/03/2024)
+## Section 2 - Good floorplan vs bad floorplan and introduction to library cells (23/11/2026-24/11/2026)
 
 ### Theory
 
@@ -400,7 +400,7 @@ exit
 exit
 ```
 
-## Section 3 - Design library cell using Magic Layout and ngspice characterization (18/03/2024 - 21/03/2024)
+## Section 3 - Design library cell using Magic Layout and ngspice characterization (25/11/2026-26/11/2026)
 
 ### Theory
 
@@ -759,7 +759,7 @@ Screenshot of magic window with rule implemented
 
 ![Screenshot from 2024-03-22 01-10-25](https://github.com/fayizferosh/soc-design-and-planning-nasscom-vsd/assets/63997454/49b1004d-f860-4ca7-86f4-4d79784a01cf)
 
-## Section 4 - Pre-layout timing analysis and importance of good clock tree (22/03/2024 - 24/03/2024)
+## Section 4 - Pre-layout timing analysis and importance of good clock tree (27/11/2026 - 28/11/2026)
 
 ### Theory
 
@@ -1552,7 +1552,7 @@ Screenshots of commands run and timing report generated
 ![Screenshot from 2024-03-26 13-50-12](https://github.com/fayizferosh/soc-design-and-planning-nasscom-vsd/assets/63997454/bf6c116b-e31c-4dce-b04f-a75430b1d03b)
 ![Screenshot from 2024-03-26 13-53-30](https://github.com/fayizferosh/soc-design-and-planning-nasscom-vsd/assets/63997454/a26e9d23-d448-4512-8676-8a2b3fb22572)
 
-## Section 5 - Final steps for RTL2GDS using tritonRoute and openSTA (25/03/2024 - 26/03/2024)
+## Section 5 - Final steps for RTL2GDS using tritonRoute and openSTA (29/11/2026 - 30/11/2026)
 
 ### Theory
 
